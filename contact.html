@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ | 株式会社NextBridge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <span class="site-logo__mark">N</span>
+        <span>NextBridge</span>
+        <span class="site-logo__jp">株式会社NextBridge</span>
+      </a>
+
+      <nav class="global-nav" aria-label="メインナビゲーション">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">ホーム</a></li>
+          <li><a href="services.html" class="nav-link">サービス紹介</a></li>
+          <li><a href="company.html" class="nav-link">会社概要</a></li>
+          <li><a href="careers.html" class="nav-link">採用情報</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <a href="contact.html" class="btn btn--primary btn--sm">お問い合わせ</a>
+      </div>
+
+      <button type="button" class="nav-toggle" aria-label="メニューを開く" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu">
+    <ul class="mobile-menu__list">
+      <li><a href="index.html" class="mobile-menu__link">ホーム</a></li>
+      <li><a href="services.html" class="mobile-menu__link">サービス紹介</a></li>
+      <li><a href="company.html" class="mobile-menu__link">会社概要</a></li>
+      <li><a href="careers.html" class="mobile-menu__link">採用情報</a></li>
+    </ul>
+    <a href="contact.html" class="btn btn--primary" style="width: 100%;">お問い合わせ</a>
+  </div>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="パンくずリスト">
+          <a href="index.html">ホーム</a>
+          <span>/</span>
+          <span>お問い合わせ</span>
+        </nav>
+        <h1 class="page-header__title">お問い合わせ</h1>
+        <p class="page-header__desc">サービスに関するご質問、資料請求、採用についてなどお気軽にお問い合わせください。</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <form id="contactForm" class="contact-form fade-up">
+          <div class="form-field">
+            <label for="companyName" class="form-label">会社名<span class="form-req">*</span></label>
+            <input type="text" id="companyName" name="companyName" class="form-input" placeholder="例：株式会社サンプル" required>
+          </div>
+
+          <div class="form-field">
+            <label for="userName" class="form-label">氏名<span class="form-req">*</span></label>
+            <input type="text" id="userName" name="userName" class="form-input" placeholder="例：山田 太郎" required>
+          </div>
+
+          <div class="form-field">
+            <label for="email" class="form-label">メールアドレス<span class="form-req">*</span></label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="name@example.com" required>
+          </div>
+
+          <div class="form-field">
+            <label for="phone" class="form-label">電話番号</label>
+            <input type="tel" id="phone" name="phone" class="form-input" placeholder="03-1234-5678">
+          </div>
+
+          <div class="form-field">
+            <label for="inquiryType" class="form-label">お問い合わせ種別<span class="form-req">*</span></label>
+            <select id="inquiryType" name="inquiryType" class="form-select" required>
+              <option value="">選択してください</option>
+              <option value="service">サービス・料金に関するご相談</option>
+              <option value="document">資料請求・デモ依頼</option>
+              <option value="recruit">採用・カジュアル面談について</option>
+              <option value="other">その他のお問い合わせ</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="message" class="form-label">お問い合わせ内容<span class="form-req">*</span></label>
+            <textarea id="message" name="message" class="form-textarea" placeholder="ご希望の時期やご質問内容をご記入ください。" required></textarea>
+          </div>
+
+          <label class="form-check">
+            <input type="checkbox" id="privacy" required>
+            <span>プライバシーポリシーに同意する</span>
+          </label>
+
+          <button type="submit" class="btn btn--primary" style="width: 100%;">送信する</button>
+
+          <div id="formNotice" class="form-notice" hidden role="status"></div>
+        </form>
+
+        <aside class="contact-aside fade-up">
+          <h2 class="contact-aside__title">株式会社NextBridge</h2>
+          <p class="contact-aside__text">
+            所在地：東京都渋谷区<br>
+            受付時間：平日 9:30〜18:30<br class="sp-only">（土日祝・年末年始を除く）
+          </p>
+        <p class="contact-note">
+            導入前のご相談やオンラインデモの<br class="sp-only">ご希望も、フォームよりお気軽に<br class="sp-only">ご連絡ください。
+        </p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">NextBridge</p>
+          <p class="footer-desc">
+            株式会社NextBridge<br>
+            所在地：東京都渋谷区<br>
+            テクノロジーで、ビジネスの架け橋をつくる
+          </p>
+        </div>
+        <div>
+          <p class="footer-heading">ページ一覧</p>
+          <ul class="footer-links">
+            <li><a href="index.html">ホーム</a></li>
+            <li><a href="services.html">サービス紹介</a></li>
+            <li><a href="company.html">会社概要</a></li>
+            <li><a href="careers.html">採用情報</a></li>
+            <li><a href="contact.html">お問い合わせ</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">プロダクト</p>
+          <ul class="footer-links">
+            <li><a href="services.html#bridge-crm">BridgeCRM</a></li>
+            <li><a href="services.html#bridge-flow">BridgeFlow</a></li>
+            <li><a href="services.html#bridge-analytics">BridgeAnalytics</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>NextBridge Inc.</span>
+        <span>© 2026 NextBridge Inc. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
